@@ -1,0 +1,38 @@
+app:
+  name: "WeAgent"
+  version: "0.1.0"
+  env: "production"
+
+wework:
+  bot_id: "aibM3Cm8V68cm5lsLoXqreLeW51vF77WaG9"
+  secret: "6y4a7ZMyNVcKeFtWDovFzXKuR2VNyWg03VwwAleNVfv"
+  token: ""
+
+llm:
+  provider: "openai"
+  api_key: "sk-MRM1IuuyTRkIdfm1OnDO9HsfUcR65PCG43eFizXYp-8"
+  base_url: "http://192.168.10.142:38009/v1"
+  model: "Qwen3.5-397B"
+  max_tokens: 8192
+  temperature: 0.7
+  timeout: 120
+
+agent:
+  max_iterations: 10
+  max_tokens: 8192
+  memory_size: 100
+
+server:
+  host: "0.0.0.0"
+  port: 8080
+
+frontend:
+  enabled: true
+  host: "0.0.0.0"
+  port: 5173
+  dist: "./frontend/dist"
+
+log:
+  level: "debug"
+  format: "text"
+  output: "stdout"
